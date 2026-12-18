@@ -2,7 +2,7 @@
 
 **Full-stack developer** working with Flutter, NestJS, React and MongoDB.
 
-**Portfolio:** [anandhakumar-m.vercel.app](https://anandhakumar-m.vercel.app)
+**Portfolio:** [anandhakumar-m.vercel.app](https://anandhakumar-m.vercel.app) | **LinkedIn:** [linkedin.com/in/anandhamurugesan](https://www.linkedin.com/in/anandhamurugesan)
 
 I build web and mobile apps and the APIs behind them. At Corporate Sports Club, I work on platforms for sports events. This account holds my personal and team projects, and my work account is [@anandhakumar-m-code](https://github.com/anandhakumar-m-code).
 
